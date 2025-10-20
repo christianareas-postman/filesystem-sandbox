@@ -1,0 +1,15 @@
+{
+  "workspace": {
+    "id": "92d2810f-7d52-4a58-b2f9-3a7ce5925562"
+  },
+  "entities": {
+    "collections": [
+      "collections/Postman Echo.postman_collection.json"
+    ],
+    "environments": [
+      "environments/Postman Echo.postman_environment.json"
+    ],
+    "specs": [],
+    "flows": []
+  }
+}
